@@ -9,20 +9,23 @@ Contamos com uma equipe de 4 integrantes para a realização do projeto:
 **Cidade:** Leópolis;<br>
 **Estado:** Paraná;<br>
 **País:** Brasil;<br>
-**Linkedin:** Não possuí.
+**Linkedin:** [Karin Nogueira](https://www.linkedin.com/in/karin-nogueira-586323218/).
 ### Formação acadêmica:
-* Ensino Médio-Completo;
-* Big Data no Agronegócio-Cursando.
+* Ensino Médio - Completo;
+* Big Data no Agronegócio - Cursando.
 ### Línguas estrangeiras:
-* Inglês-Básico.
+* Inglês - Básico.
 ### Competências:
 * Pacote Office - Baixo;
 * Python - Médio;
-* Photoshop - Baixo;
-* Sony Vegas - Médio;
-* GitHub - Baixo;
-* Visual Studio Code - Baixo;
-* Eletroeletrônica - Baixo.
+* C++ - Médio;
+* MongoDB - Médio;
+* Photoshop - Alto;
+* Sony Vegas - Alto;
+* GitHub - Médio;
+* Visual Studio Code - Médio;
+* Eletroeletrônica - Baixo;
+* Desenho e impressão 3D - Médio.
 <br><br><br><br><br>
 ![](https://i.ibb.co/SvQ9Nwb/Mateus-Pronto.jpg)<br>
 ### Dados pessoais:
@@ -33,43 +36,49 @@ Contamos com uma equipe de 4 integrantes para a realização do projeto:
 **País:** Brasil;<br>
 **Linkedin:** [Mateus Bonacina](https://www.linkedin.com/in/mateus-bonacina-a265b6204/).
 ### Formação acadêmica:
-* Ensino Médio-Completo;
-* Big Data no Agronegócio-Cursando.
+* Ensino Médio - Completo;
+* Big Data no Agronegócio - Cursando.
 ### Línguas estrangeiras:
-* Inglês-Básico.
+* Inglês - Básico.
 ### Competências:
 * Pacote Office - Médio;
 * Python - Médio;
+* C++ - Médio;
+* MongoDB - Médio;
 * Photoshop - Médio;
 * Sony Vegas - Médio;
 * GitHub - Médio;
 * Visual Studio Code - Médio;
-* Eletroeletrônica - Baixo.
+* Eletroeletrônica - Baixo;
+* Desenho e impressão 3D - Baixo.
 <br><br><br><br><br>
 ![](https://i.ibb.co/nP57CmD/rafael-zanette-pronto.jpg)<br>
 ### Dados pessoais:
 **Nome:** Rafael José Zanette;<br>
-**Idade:** 29 anos;<br>
+**Idade:** 30 anos;<br>
 **Cidade:** São Carlos;<br>
 **Estado:** São Paulo;<br>
 **País:** Brasil;<br>
-**Linkedin:** Não possuí.
+**Linkedin:** [Rafael Zanette](http://www.linkedin.com/in/rafael-zanette).
 ### Formação acadêmica:
-* Ensino Médio-Completo;
-* Pós-graduação em Comércio Exterior e Negócios Internacionais-Completo;
-* Graduação em Administração-Completo;
-* Big Data no Agronegócio-Cursando.
+* Ensino Médio - Completo;
+* Pós-graduação em Comércio Exterior e Negócios Internacionais - Completo;
+* Graduação em Administração - Completo;
+* Big Data no Agronegócio - Cursando.
 ### Línguas estrangeiras:
-* Inglês-Intermediário.
-* Espanhol-Básico
+* Inglês - Intermediário.
+* Espanhol - Básico
 ### Competências:
 * Pacote Office - Médio;
 * Python - Médio;
-* Photoshop - Baixo;
+* C++ - Baixo;
+* MongoDB - Baixo;
+* Photoshop - Médio;
 * Sony Vegas - Baixo;
 * GitHub - Médio;
 * Visual Studio Code - Médio;
-* Eletroeletrônica - Baixo.
+* Eletroeletrônica - Médio;
+* Desenho e impressão 3D - Baixo.
 <br><br><br><br><br>
 ![](https://i.ibb.co/dpSWhMF/Ricardo-Nova.jpg)<br>
 ### Dados pessoais:
@@ -80,20 +89,23 @@ Contamos com uma equipe de 4 integrantes para a realização do projeto:
 **País:** Brasil;<br>
 **Linkedin:** Não possuí.
 ### Formação acadêmica:
-* Ensino Médio-Completo;
-* Técnico em Informática-Completo;
-* Técnico em Mecatrônica-Completo;
-* Big Data no Agronegócio-Cursando.
+* Ensino Médio - Completo;
+* Técnico em Informática - Completo;
+* Técnico em Mecatrônica - Completo;
+* Big Data no Agronegócio - Cursando.
 ### Línguas estrangeiras:
-* Inglês-Básico.
+* Inglês - Básico.
 ### Competências:
 * Pacote Office - Médio;
 * Python - Médio;
-* Photoshop - Médio;
+* C++ - Médio;
+* MongoDB - Baixo;
+* Photoshop - Baixo;
 * Sony Vegas - Baixo;
 * GitHub - Médio;
 * Visual Studio Code - Médio;
-* Eletroeletrônica - Médio.
+* Eletroeletrônica - Médio;
+* Desenho e impressão 3D - Médio.
 
 
 ***
