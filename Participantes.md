@@ -1,112 +1,118 @@
 # Participantes
 
-Contamos com uma equipe de 4 integrantes para a realização do projeto:
+Contamos com uma equipe de 7 integrantes para a realização do projeto:
 <br><br><br>
-![](https://i.ibb.co/bFx29jc/Karin-Pronto.jpg)
+![](https://i.ibb.co/wKWH21w/Fabricio-Ferreira-Cez-rio.jpg)
 ### Dados pessoais:
-**Nome:** Karin Angela Nogueira;<br>
-**Idade:** 20 anos;<br>
-**Cidade:** Leópolis;<br>
-**Estado:** Paraná;<br>
-**País:** Brasil;<br>
-**Linkedin:** [Karin Nogueira](https://www.linkedin.com/in/karin-nogueira-586323218/).
+**Nome:** Fabrício Ferreira Cezário<br>
+**Idade:** 19 anos<br>
+**Cidade:** Pompeia<br>
+**Estado:** São Paulo<br>
+**País:** Brasil<br>
+**Linkedin:**
 ### Formação acadêmica:
 * Ensino Médio - Completo;
 * Big Data no Agronegócio - Cursando.
 ### Línguas estrangeiras:
 * Inglês - Básico.
 ### Competências:
-* Pacote Office - Baixo;
-* Python - Médio;
-* C++ - Médio;
-* MongoDB - Médio;
-* Photoshop - Alto;
-* Sony Vegas - Alto;
-* GitHub - Médio;
-* Visual Studio Code - Médio;
-* Eletroeletrônica - Baixo;
-* Desenho e impressão 3D - Médio.
 <br><br><br><br><br>
-![](https://i.ibb.co/SvQ9Nwb/Mateus-Pronto.jpg)<br>
-### Dados pessoais:
-**Nome:** Mateus Bonacina Zanguettin;<br>
-**Idade:** 18 anos;<br>
-**Cidade:** Pompeia;<br>
-**Estado:** São Paulo;<br>
-**País:** Brasil;<br>
-**Linkedin:** [Mateus Bonacina](https://www.linkedin.com/in/mateus-bonacina-a265b6204/).
-### Formação acadêmica:
-* Ensino Médio - Completo;
-* Big Data no Agronegócio - Cursando.
-### Línguas estrangeiras:
-* Inglês - Básico.
-### Competências:
-* Pacote Office - Médio;
-* Python - Médio;
-* C++ - Médio;
-* MongoDB - Médio;
-* Photoshop - Médio;
-* Sony Vegas - Médio;
-* GitHub - Médio;
-* Visual Studio Code - Médio;
-* Eletroeletrônica - Baixo;
-* Desenho e impressão 3D - Baixo.
-<br><br><br><br><br>
-![](https://i.ibb.co/nP57CmD/rafael-zanette-pronto.jpg)<br>
-### Dados pessoais:
-**Nome:** Rafael José Zanette;<br>
-**Idade:** 30 anos;<br>
-**Cidade:** São Carlos;<br>
-**Estado:** São Paulo;<br>
-**País:** Brasil;<br>
-**Linkedin:** [Rafael Zanette](http://www.linkedin.com/in/rafael-zanette).
-### Formação acadêmica:
-* Ensino Médio - Completo;
-* Pós-graduação em Comércio Exterior e Negócios Internacionais - Completo;
-* Graduação em Administração - Completo;
-* Big Data no Agronegócio - Cursando.
-### Línguas estrangeiras:
-* Inglês - Intermediário.
-* Espanhol - Básico
-### Competências:
-* Pacote Office - Médio;
-* Python - Médio;
-* C++ - Baixo;
-* MongoDB - Baixo;
-* Photoshop - Médio;
-* Sony Vegas - Baixo;
-* GitHub - Médio;
-* Visual Studio Code - Médio;
-* Eletroeletrônica - Médio;
-* Desenho e impressão 3D - Baixo.
-<br><br><br><br><br>
-![](https://i.ibb.co/dpSWhMF/Ricardo-Nova.jpg)<br>
-### Dados pessoais:
-**Nome:** Ricardo Silva dos Santos;<br>
-**Idade:** 37 anos;<br>
-**Cidade:** São Carlos;<br>
-**Estado:** São Paulo;<br>
-**País:** Brasil;<br>
-**Linkedin:** Não possuí.
-### Formação acadêmica:
-* Ensino Médio - Completo;
-* Técnico em Informática - Completo;
-* Técnico em Mecatrônica - Completo;
-* Big Data no Agronegócio - Cursando.
-### Línguas estrangeiras:
-* Inglês - Básico.
-### Competências:
-* Pacote Office - Médio;
-* Python - Médio;
-* C++ - Médio;
-* MongoDB - Baixo;
-* Photoshop - Baixo;
-* Sony Vegas - Baixo;
-* GitHub - Médio;
-* Visual Studio Code - Médio;
-* Eletroeletrônica - Médio;
-* Desenho e impressão 3D - Médio.
 
+![](https://i.ibb.co/4THbLy5/Mateus-Bonacina-Zanguettin.jpg)
+### Dados pessoais:
+**Nome:** Mateus Bonacina Zanguettin<br>
+**Idade:** 19 anos<br>
+**Cidade:** Pompeia<br>
+**Estado:** São Paulo<br>
+**País:** Brasil<br>
+**Linkedin:** [Mateus Bonacina Zanguettin](https://www.linkedin.com/in/mateus-bonacina-zanguettin/).
+### Formação acadêmica:
+* Ensino Médio - Completo;
+* Big Data no Agronegócio - Cursando.
+### Línguas estrangeiras:
+* Inglês - Básico.
+### Competências:
+<br><br><br><br><br>
+
+![](https://i.ibb.co/8MSTZzr/Nat-lia-Mendes-Baptista.jpg)
+### Dados pessoais:
+**Nome:** Natália Oliveira Mendes Baptista<br>
+**Idade:** 25 anos<br>
+**Cidade:** Marília<br>
+**Estado:** São Paulo<br>
+**País:** Brasil<br>
+**Linkedin:**
+### Formação acadêmica:
+* Ensino Médio - Completo;
+* Big Data no Agronegócio - Cursando.
+### Línguas estrangeiras:
+* Inglês - Básico.
+### Competências:
+<br><br><br><br><br>
+
+![]()
+### Dados pessoais:
+**Nome:** Rafael José Zanette<br>
+**Idade:** 30 anos<br>
+**Cidade:** São Carlos<br>
+**Estado:** São Paulo<br>
+**País:** Brasil<br>
+**Linkedin:**
+### Formação acadêmica:
+* Ensino Médio - Completo;
+* Big Data no Agronegócio - Cursando.
+### Línguas estrangeiras:
+* Inglês - Básico.
+### Competências:
+<br><br><br><br><br>
+
+![](https://i.ibb.co/YNwsft5/Ricardo-Silva-dos-Santos.jpg)
+### Dados pessoais:
+**Nome:** Ricardo Silva dos Santos<br>
+**Idade:** 38 anos<br>
+**Cidade:** São Carlos<br>
+**Estado:** São Paulo<br>
+**País:** Brasil<br>
+**Linkedin:**
+### Formação acadêmica:
+* Ensino Médio - Completo;
+* Big Data no Agronegócio - Cursando.
+### Línguas estrangeiras:
+* Inglês - Básico.
+### Competências:
+<br><br><br><br><br>
+
+![]()
+### Dados pessoais:
+**Nome:** Rafael José Zanette<br>
+**Idade:** 30 anos<br>
+**Cidade:** São Carlos<br>
+**Estado:** São Paulo<br>
+**País:** Brasil<br>
+**Linkedin:**
+### Formação acadêmica:
+* Ensino Médio - Completo;
+* Big Data no Agronegócio - Cursando.
+### Línguas estrangeiras:
+* Inglês - Básico.
+### Competências:
+<br><br><br><br><br>
+
+![]()
+### Dados pessoais:
+**Nome:** Vitor Hugo<br>
+**Idade:** <br>
+**Cidade:** Tupã<br>
+**Estado:** São Paulo<br>
+**País:** Brasil<br>
+**Linkedin:**
+### Formação acadêmica:
+* Ensino Médio - Completo;
+* Big Data no Agronegócio - Cursando.
+### Línguas estrangeiras:
+* Inglês - Básico.
+### Competências:
+<br><br><br><br><br>
 
 ***
 
